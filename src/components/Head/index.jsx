@@ -7,7 +7,7 @@ export function Head(){
     return <div className='header'>
         <nav className='nav-container'>
             <NavLink to='/news' className={setActive}>Новости</NavLink>
-            <NavLink to='/about'className={setActive}>О проекте</NavLink>
+            <NavLink to='/about'className={setActive}>Проект</NavLink>
             <NavLink to='/contact'className={setActive}>Контакты</NavLink>
         </nav>
     </div>

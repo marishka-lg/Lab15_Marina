@@ -2,22 +2,18 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgb(181, 212, 202);
+    background-color: rgb(193, 146, 241);
     height: 100vh;
     width: 100%;
 }
 
 .main_container{
     width: 100%;
-    height: 100%;
-    max-width: 1200px;
-    background-color: rgb(236, 190, 134);
+    height: 100vh;
+    max-width: 1500px;
+    background-color: rgb(245, 236, 166);
     display:grid;
     grid-template-columns: 1fr 3fr 1fr;
-}
-
-.main_container > * {
-    border:1px solid white;
 }
 
 .flex-center{
